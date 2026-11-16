@@ -339,7 +339,7 @@ I'm interested in game development and cybersecurity, but I love doing anything.
 [![Learned](https://go-skill-icons.vercel.app/api/icons?i=c,cpp,javascript,typescript,python,assembly,ocaml,bash&titles=true)](https://github.com/LelouchFR/skill-icons)
 
 #### Currently studying
-[![Studying](https://go-skill-icons.vercel.app/api/icons?i=java,php,kotlin,dart,rust&titles=true)](https://github.com/LelouchFR/skill-icons)
+[![Studying](https://go-skill-icons.vercel.app/api/icons?i=cs,java,php,kotlin,dart,rust&titles=true)](https://github.com/LelouchFR/skill-icons)
 
 ### Web Development
 #### Frontend
@@ -350,7 +350,7 @@ I'm interested in game development and cybersecurity, but I love doing anything.
 
 #### Backend
 ##### Currently studying
-[![Studying](https://go-skill-icons.vercel.app/api/icons?i=django,symfony&titles=true)](https://github.com/LelouchFR/skill-icons)
+[![Studying](https://go-skill-icons.vercel.app/api/icons?i=dotnet,django,symfony&titles=true)](https://github.com/LelouchFR/skill-icons)
 
 ### Mobile Development
 #### Currently studying
