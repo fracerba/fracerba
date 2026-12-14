@@ -343,7 +343,7 @@ I'm interested in game development and cybersecurity, but I love doing anything.
 
 ### Web Development
 #### Frontend
-[![Learned](https://skillicons.dev/icons?i=html,css,javascript,typescript,bootstrap&titles=true)](https://github.com/tandpfun/skill-icons)
+[![Learned](https://go-skill-icons.vercel.app/api/icons?i=html,css,javascript,typescript,bootstrap&titles=true)](https://github.com/LelouchFR/skill-icons)
 
 #### Currently studying
 [![Studying](https://go-skill-icons.vercel.app/api/icons?i=react,vite,tailwindcss,svelte&titles=true)](https://github.com/LelouchFR/skill-icons)
